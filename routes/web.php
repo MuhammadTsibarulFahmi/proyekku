@@ -3,9 +3,13 @@
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\MahasiswaController;
+use App\Http\Controllers\AlatKesehatanController;
 
-Route::resource('mahasiswa', MahasiswaController::class)->name('mahasiswa', 'mahasiswa');
+// CRUD Mahasiswa
+Route::resource('mahasiswa', MahasiswaController::class)->names('mahasiswa');
 
+// CRUD Alat Kesehatan
+Route::resource('alatkesehatan', AlatKesehatanController::class)->names('alatkesehatan');
 
 Route::get('/', function () {
     return view('home');
