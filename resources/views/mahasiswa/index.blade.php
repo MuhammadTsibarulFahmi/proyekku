@@ -1,5 +1,5 @@
 <!-- resources/views/mahasiswa/index.blade.php -->
-@extends('layouts.app') {{-- atau 'layouts.app' tergantung nama layout Anda; Anda sebut app.blade.php --}}
+@extends('app') {{-- atau 'layouts.app' tergantung nama layout Anda; Anda sebut app.blade.php --}}
 @section('title','Daftar Mahasiswa')
 
 @section('content')
